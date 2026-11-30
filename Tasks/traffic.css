@@ -1,0 +1,72 @@
+section{
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#box{
+    height: 550px;
+    width: 200px;
+    background-color: black;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.col{
+    height: 150px;
+    width: 150px;
+    border-radius: 50%;
+    animation-timing-function: ease-in;
+    animation-duration:2s;
+    animation-direction: normal;
+    animation-iteration-count: 1;
+    animation-fill-mode: backwards;
+}
+.r{
+    border: 5px solid red;
+    background-color: red;
+    animation-name: rcolor;
+    animation-delay: 0s;
+    box-shadow: 0px 0px 15px rgb(242, 97, 97);
+}
+.y{
+    background-color: yellow;
+    border: 5px solid yellow;
+    animation-name: ycolor;
+    animation-delay: 1s;
+    box-shadow:0px 0px 15px rgb(240, 240, 83);
+}
+.g{
+    background-color: greenyellow;
+    border: 5px solid greenyellow;
+    animation-name: gcolor;
+    animation-delay: 2s;
+    box-shadow: 0px 0px 15px rgb(191, 246, 110);
+}
+@keyframes rcolor{
+    0%{
+        background-color: rgba(255, 0, 0, 0);
+    }
+    100%{
+        background-color: red;
+    }
+}
+@keyframes ycolor{
+    0%{
+        background-color: rgba(255, 0, 0, 0);
+    }
+    100%{
+        background-color: yellow;
+    }
+}
+@keyframes gcolor{
+    0%{
+        background-color: rgba(255, 0, 0, 0);
+    }
+    100%{
+        background-color: greenyellow;
+    }
+}
