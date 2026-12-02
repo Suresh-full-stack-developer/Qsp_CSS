@@ -1,0 +1,159 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+section {
+    background-color: skyblue;
+    font-family: Arial, sans-serif;
+}
+
+.main {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 15px;
+}
+
+.contact-form {
+    background-color: white;
+    width: 655px;
+    padding: 35px;
+    border-radius: 14px;
+}
+
+h2 {
+    font-size: 25px;
+    margin-bottom: 28px;
+    color: #182b28;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 24px;
+}
+
+label {
+    font-size: 14px;
+    color: #454d4a;
+    margin-bottom: 10px;
+}
+
+label span {
+    color: #555;
+}
+
+input[type="text"],
+input[type="email"],
+textarea {
+    width: 100%;
+    border: 1px solid #aeb7b3;
+    border-radius: 7px;
+    padding: 12px;
+    font-size: 15px;
+    outline: none;
+}
+
+input[type="text"],
+input[type="email"] {
+    height: 46px;
+}
+
+input:focus,
+textarea:focus {
+    border: 1px solid #087f68;
+}
+
+.name-fields {
+    display: flex;
+    gap: 15px;
+}
+
+.name-fields .form-group {
+    flex: 1;
+}
+
+.query-fields {
+    display: flex;
+    gap: 15px;
+}
+
+.radio-box {
+    border: 1px solid #aeb7b3;
+    border-radius: 7px;
+    height: 46px;
+    flex: 1;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 0 20px;
+    margin: 0;
+}
+
+/* .radio-box input {
+    width: 18px;
+    height: 18px;
+    accent-color: #087f68;
+} */
+
+textarea {
+    height: 93px;
+    resize: vertical;
+}
+
+.consent {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin: 35px 0;
+}
+
+.consent input {
+    width: 17px;
+    height: 17px;
+    accent-color: #087f68;
+}
+
+.consent label {
+    margin: 0;
+}
+
+button {
+    width: 100%;
+    height: 53px;
+    background-color: #07846f;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #056b5a;
+}
+
+/* Responsive Design */
+
+@media (max-width: 600px) {
+
+    .contact-form {
+        width: 100%;
+        padding: 25px 20px;
+    }
+
+    .name-fields {
+        flex-direction: column;
+        gap: 0;
+    }
+
+    .query-fields {
+        flex-direction: column;
+    }
+
+}
