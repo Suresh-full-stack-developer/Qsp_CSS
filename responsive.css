@@ -18,11 +18,18 @@ div{
     width: 200px;
     background-color: seashell;
 }
-@media screen and(max-width:860px) {
+@media screen and (max-width:860px) {
     main{
         height: 650px;
         width: 700px;
         flex-wrap: wrap;
+    } 
+}
+@media screen and (max-width:440px) {
+    main{
+        height: 1300px;
+        width: 300px;
+        background-attachment: scroll;
     }
     
 }
