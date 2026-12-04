@@ -1,0 +1,116 @@
+@import url("https://fonts.googleapis.com/css2?family=Asimovian&family=Black+Ops+One&family=Jost:ital,wght@0,100..900;1,100..900&family=Outfit:wght@100..900&display=swap");
+
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  font-family: Outfit;
+}
+
+section {
+  height: 100vh;
+  width: 100%;
+  background-color: beige;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+main {
+  height: 70%;
+  width: 70%;
+  background-color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+#card-box {
+  height: 60%;
+  width: 100%;
+  border: 3px solid black;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+}
+.card {
+  height: 95%;
+  width: 30%;
+  border: 3px solid blue;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  padding-left: 20px;
+}
+.c-logo {
+  height: 30%;
+  width: 30%;
+  border: 3px solid brown;
+}
+.l1 {
+  background-image: url(../Assets/Moneyback.fcdd7874.svg);
+}
+.l2 {
+  background-image: url(../Assets/BlueTick.75f91d18.svg);
+}
+.l3 {
+  background-image: url(../Assets/AIPowered.ac7a75bb.svg);
+}
+
+.c-content {
+  height: 50%;
+  width: 90%;
+  border: 3px solid green;
+}
+
+.c-content h2 {
+  font-size: 20px;
+}
+
+.c-content p {
+  font-size: 15px;
+}
+
+#vip-box {
+  height: 35%;
+  width: 100%;
+  border: 3px solid red;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+}
+
+#vip-logo {
+  height: 90%;
+  width: 30%;
+  border: 3px solid black;
+  background-image: url(../Assets/vip_logo.svg);
+  background-size: 70% 70%;
+}
+
+#vip-content {
+  height: 90%;
+  width: 65%;
+  border: 3px solid blue;
+  display: flex;
+  flex-direction: column;
+  padding-left: 10px;
+  justify-content: center;
+  gap: 20px;
+}
+
+#vip-content p {
+  font-size: 30px;
+  font-weight: 500;
+}
+
+#vip-content button {
+  height: 50px;
+  width: 150px;
+  background-color: purple;
+  color: white;
+  border: none;
+  border-radius: 20px;
+}
